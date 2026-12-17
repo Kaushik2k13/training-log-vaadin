@@ -1,0 +1,582 @@
+{
+ "Dumbbell shoulder press": [
+  {
+   "n": "Seated machine shoulder press",
+   "sets": "3",
+   "reps": "10",
+   "why": "Guided path, easy to load in small steps."
+  },
+  {
+   "n": "Arnold press",
+   "sets": "3",
+   "reps": "10",
+   "why": "Rotating dumbbell press, more front and side shoulder. Go a bit lighter."
+  },
+  {
+   "n": "Pike push-up",
+   "sets": "3",
+   "reps": "8",
+   "why": "Bodyweight overhead push, hips high."
+  }
+ ],
+ "Side plank": [
+  {
+   "n": "Side plank with hip dip",
+   "sets": "3",
+   "reps": "10/side",
+   "why": "Lower and lift the hip each rep. Harder than the hold."
+  },
+  {
+   "n": "Suitcase carry",
+   "sets": "3",
+   "reps": "20 m/side",
+   "why": "Walk with one heavy dumbbell. Obliques plus grip."
+  },
+  {
+   "n": "Cable woodchop",
+   "sets": "3",
+   "reps": "10/side",
+   "why": "Rotational core, good for twisting into holds."
+  }
+ ],
+ "Light finger hangs": [
+  {
+   "n": "Dead hang",
+   "sets": "3",
+   "reps": "10s",
+   "why": "Full hang from a bar, feet off. Only when the light hangs feel easy."
+  },
+  {
+   "n": "Plate pinch hold",
+   "sets": "3",
+   "reps": "20s",
+   "why": "Pinch two smooth plates together. Thumb and pinch strength, no finger pulleys loaded."
+  },
+  {
+   "n": "Farmer carry",
+   "sets": "3",
+   "reps": "30 m",
+   "why": "Heavy dumbbells, walk tall. Whole-hand grip, kind to fingertips."
+  }
+ ],
+ "Biceps curl": [
+  {
+   "n": "Cable curl",
+   "sets": "3",
+   "reps": "12",
+   "why": "Constant tension through the whole rep. Good when the dumbbells are taken."
+  },
+  {
+   "n": "EZ-bar curl",
+   "sets": "3",
+   "reps": "10",
+   "why": "Easier on the wrists and lets you load a bit heavier."
+  },
+  {
+   "n": "Incline dumbbell curl",
+   "sets": "3",
+   "reps": "10",
+   "why": "Long stretch at the bottom. Go about 20% lighter than your normal curl."
+  },
+  {
+   "n": "Chin-up hold",
+   "sets": "3",
+   "reps": "15s",
+   "why": "Biceps plus grip in one, straight carryover to climbing. Skip if your fingertips are sore."
+  }
+ ],
+ "Hammer curl": [
+  {
+   "n": "Rope hammer curl",
+   "sets": "3",
+   "reps": "12",
+   "why": "Same neutral grip on the cable, smoother on the elbows."
+  },
+  {
+   "n": "Cross-body hammer curl",
+   "sets": "3",
+   "reps": "10",
+   "why": "Hits the brachialis from a slightly different angle."
+  },
+  {
+   "n": "Reverse-grip EZ curl",
+   "sets": "3",
+   "reps": "12",
+   "why": "Palms down works forearms hard. Good for climbing grip."
+  }
+ ],
+ "Overhead triceps extension": [
+  {
+   "n": "Cable overhead extension",
+   "sets": "3",
+   "reps": "12",
+   "why": "Same long-head stretch with a rope, steadier than a dumbbell."
+  },
+  {
+   "n": "Skull crusher",
+   "sets": "3",
+   "reps": "10",
+   "why": "EZ bar or dumbbells lying on a bench. Lower slowly to the forehead."
+  },
+  {
+   "n": "Close-grip push-up",
+   "sets": "3",
+   "reps": "12",
+   "why": "No kit needed. Elbows tucked to the ribs."
+  }
+ ],
+ "Reverse-hand dips": [
+  {
+   "n": "Rope pushdown",
+   "sets": "3",
+   "reps": "12",
+   "why": "Easy to add weight in small steps. Type the kg."
+  },
+  {
+   "n": "Straight-bar pushdown",
+   "sets": "3",
+   "reps": "12",
+   "why": "Lets you go a little heavier than the rope."
+  },
+  {
+   "n": "Diamond push-up",
+   "sets": "3",
+   "reps": "10",
+   "why": "Bodyweight triceps that also works the chest."
+  }
+ ],
+ "Lateral raises": [
+  {
+   "n": "Cable lateral raise",
+   "sets": "3",
+   "reps": "12",
+   "why": "One arm at a time, tension right from the bottom."
+  },
+  {
+   "n": "Machine lateral raise",
+   "sets": "3",
+   "reps": "12",
+   "why": "Locks your body in, so the shoulders do all the work."
+  },
+  {
+   "n": "Lean-away lateral raise",
+   "sets": "3",
+   "reps": "12",
+   "why": "Hold a post with one hand and lean out. Longer range, go lighter."
+  }
+ ],
+ "Rear delt": [
+  {
+   "n": "Bent-over dumbbell reverse fly",
+   "sets": "3",
+   "reps": "15",
+   "why": "Dumbbell version, around 6-8 kg each to start."
+  },
+  {
+   "n": "Cable reverse fly",
+   "sets": "3",
+   "reps": "15",
+   "why": "Cross the cables at chest height and pull out wide."
+  },
+  {
+   "n": "Band pull-apart",
+   "sets": "3",
+   "reps": "20",
+   "why": "Light and quick. Also a good shoulder warm-up before climbing."
+  }
+ ],
+ "Face pull": [
+  {
+   "n": "Band face pull",
+   "sets": "3",
+   "reps": "20",
+   "why": "Same movement with a band if the cable is busy."
+  },
+  {
+   "n": "Prone Y-raise",
+   "sets": "3",
+   "reps": "12",
+   "why": "Lie face down on an incline bench with light plates. Builds the shoulder health climbers need."
+  },
+  {
+   "n": "Cable external rotation",
+   "sets": "3",
+   "reps": "12/side",
+   "why": "Very light. Protects the rotator cuff for overhead reaches on the wall."
+  }
+ ],
+ "Lat pulldown": [
+  {
+   "n": "Assisted pull-up",
+   "sets": "3",
+   "reps": "8",
+   "why": "Closest to climbing. Use the machine counterweight and lower it over time."
+  },
+  {
+   "n": "Single-arm cable pulldown",
+   "sets": "3",
+   "reps": "10/side",
+   "why": "Works one side at a time, like reaching for a hold."
+  },
+  {
+   "n": "Close-grip pulldown",
+   "sets": "3",
+   "reps": "10",
+   "why": "Neutral V-handle. More lower lats and biceps."
+  }
+ ],
+ "Row (seated cable / vertical)": [
+  {
+   "n": "One-arm dumbbell row",
+   "sets": "3",
+   "reps": "10/side",
+   "why": "Free weight, brace on a bench. You did 14 kg on Oct 24."
+  },
+  {
+   "n": "Chest-supported dumbbell row",
+   "sets": "3",
+   "reps": "10",
+   "why": "Lie face down on an incline bench, so the lower back rests."
+  },
+  {
+   "n": "Inverted row",
+   "sets": "3",
+   "reps": "10",
+   "why": "Bodyweight under a Smith bar. Walk your feet forward to make it harder."
+  }
+ ],
+ "Scapular pull-ups": [
+  {
+   "n": "Scapular pulldown",
+   "sets": "3",
+   "reps": "12",
+   "why": "Same shoulder-blade movement on the pulldown machine. No finger load, good on sore-skin days."
+  },
+  {
+   "n": "Active hang",
+   "sets": "3",
+   "reps": "15s",
+   "why": "Hang with shoulders pulled down. Builds grip at the same time."
+  }
+ ],
+ "Negative pull-ups": [
+  {
+   "n": "Assisted pull-up",
+   "sets": "3",
+   "reps": "6",
+   "why": "Full pull-up with machine help. Easier on fingers than negatives."
+  },
+  {
+   "n": "Slow eccentric pulldown",
+   "sets": "3",
+   "reps": "6",
+   "why": "Pulldown with a 5-second lowering. Same idea, no hanging."
+  },
+  {
+   "n": "Flexed-arm hang",
+   "sets": "3",
+   "reps": "10s",
+   "why": "Hold at the top, chin over the bar. Builds lock-off strength for climbing."
+  }
+ ],
+ "Suitcase crunches": [
+  {
+   "n": "Side plank",
+   "sets": "3",
+   "reps": "30s/side",
+   "why": "Same side-core work, no weight needed."
+  },
+  {
+   "n": "Suitcase carry",
+   "sets": "3",
+   "reps": "20 m/side",
+   "why": "Walk with one heavy dumbbell. Core plus grip. You did 12 kg on Oct 20."
+  },
+  {
+   "n": "Cable woodchop",
+   "sets": "3",
+   "reps": "10/side",
+   "why": "Rotational core. Good for twisting into holds."
+  }
+ ],
+ "Dead bugs": [
+  {
+   "n": "Bird dog",
+   "sets": "3",
+   "reps": "10/side",
+   "why": "Same opposite-arm, opposite-leg pattern, on hands and knees."
+  },
+  {
+   "n": "Hollow body hold",
+   "sets": "3",
+   "reps": "20s",
+   "why": "Harder version of the same idea. Lower back pressed down."
+  },
+  {
+   "n": "Reverse crunch",
+   "sets": "3",
+   "reps": "12",
+   "why": "Lower abs, which keep your feet on the wall on overhangs."
+  }
+ ],
+ "Plank": [
+  {
+   "n": "Body saw",
+   "sets": "3",
+   "reps": "10",
+   "why": "Plank on forearms, rock forward and back. Much harder than a static hold."
+  },
+  {
+   "n": "Plank shoulder taps",
+   "sets": "3",
+   "reps": "20",
+   "why": "High plank, tap each shoulder without the hips rocking."
+  },
+  {
+   "n": "Side plank",
+   "sets": "2",
+   "reps": "45s/side",
+   "why": "Works the obliques your front plank misses."
+  }
+ ],
+ "Leg press": [
+  {
+   "n": "Goblet squat",
+   "sets": "3",
+   "reps": "12",
+   "why": "One dumbbell at the chest. You did 12.5 kg on Oct 24."
+  },
+  {
+   "n": "Hack squat",
+   "sets": "3",
+   "reps": "10",
+   "why": "Machine squat, more quads. Start well below your leg-press weight."
+  },
+  {
+   "n": "Smith machine squat",
+   "sets": "3",
+   "reps": "10",
+   "why": "Guided bar, feet slightly forward."
+  }
+ ],
+ "Bulgarian split squat": [
+  {
+   "n": "Reverse lunge",
+   "sets": "3",
+   "reps": "10/leg",
+   "why": "Easier on balance and knees. Same dumbbells."
+  },
+  {
+   "n": "Walking lunge",
+   "sets": "2",
+   "reps": "10/leg",
+   "why": "Covers distance, more of a burn. Light dumbbells."
+  },
+  {
+   "n": "Step-up",
+   "sets": "3",
+   "reps": "10/leg",
+   "why": "Onto a bench at knee height. Very close to high-stepping on the wall."
+  }
+ ],
+ "Romanian deadlift": [
+  {
+   "n": "Single-leg Romanian deadlift",
+   "sets": "3",
+   "reps": "8/leg",
+   "why": "Same hinge on one leg. Balance and hamstrings. Go lighter."
+  },
+  {
+   "n": "Good morning",
+   "sets": "3",
+   "reps": "10",
+   "why": "Bar on the back, hinge forward. Keep it light."
+  },
+  {
+   "n": "Back extension",
+   "sets": "3",
+   "reps": "12",
+   "why": "45° bench. Round the upper back slightly to work the hamstrings."
+  }
+ ],
+ "Leg curl": [
+  {
+   "n": "Seated leg curl",
+   "sets": "3",
+   "reps": "12",
+   "why": "If you usually lie down, sit instead. Different angle on the hamstrings."
+  },
+  {
+   "n": "Stability ball curl",
+   "sets": "3",
+   "reps": "12",
+   "why": "Bodyweight, hips up, roll the ball in with your heels."
+  },
+  {
+   "n": "Nordic curl (assisted)",
+   "sets": "3",
+   "reps": "5",
+   "why": "Hard. Anchor your feet and lower slowly, catch yourself with your hands."
+  }
+ ],
+ "Glute drive": [
+  {
+   "n": "Barbell hip thrust",
+   "sets": "3",
+   "reps": "12",
+   "why": "Back on a bench, bar across the hips. Same move with free weight."
+  },
+  {
+   "n": "Cable kickback",
+   "sets": "3",
+   "reps": "12/leg",
+   "why": "One leg at a time. Good for high-stepping and heel hooks."
+  },
+  {
+   "n": "Single-leg glute bridge",
+   "sets": "3",
+   "reps": "12/leg",
+   "why": "Bodyweight on the floor, both sides even."
+  }
+ ],
+ "Leg extension": [
+  {
+   "n": "Sissy squat (assisted)",
+   "sets": "3",
+   "reps": "10",
+   "why": "Hold a post and lean back with knees forward. Bodyweight quads."
+  },
+  {
+   "n": "Spanish squat",
+   "sets": "3",
+   "reps": "12",
+   "why": "Band behind the knees, sit back. Kind to the knees."
+  },
+  {
+   "n": "Heels-elevated goblet squat",
+   "sets": "3",
+   "reps": "12",
+   "why": "Small plate under the heels puts more on the quads."
+  }
+ ],
+ "Calf raises": [
+  {
+   "n": "Seated calf raise",
+   "sets": "3",
+   "reps": "15",
+   "why": "Bent knee works the deeper soleus muscle."
+  },
+  {
+   "n": "Single-leg calf raise",
+   "sets": "3",
+   "reps": "12/leg",
+   "why": "Bodyweight on a step, full stretch at the bottom."
+  },
+  {
+   "n": "Leg press calf raise",
+   "sets": "3",
+   "reps": "15",
+   "why": "Balls of your feet on the bottom edge of the leg-press plate."
+  }
+ ],
+ "Dumbbell chest press": [
+  {
+   "n": "Push-up",
+   "sets": "3",
+   "reps": "15",
+   "why": "No kit needed. Add a plate on the back when 3×15 is easy."
+  },
+  {
+   "n": "Machine chest press",
+   "sets": "3",
+   "reps": "10",
+   "why": "Guided path, easy to go heavier safely."
+  },
+  {
+   "n": "Barbell bench press",
+   "sets": "3",
+   "reps": "8",
+   "why": "Start with the empty bar (20 kg) and use a spotter or safety pins."
+  }
+ ],
+ "Incline dumbbell press": [
+  {
+   "n": "Incline machine press",
+   "sets": "3",
+   "reps": "10",
+   "why": "Guided incline, upper chest."
+  },
+  {
+   "n": "Low-to-high cable fly",
+   "sets": "3",
+   "reps": "12",
+   "why": "Upper chest with a squeeze. Light weight."
+  },
+  {
+   "n": "Decline push-up",
+   "sets": "3",
+   "reps": "10",
+   "why": "Feet on a bench. Bodyweight upper chest and shoulders."
+  }
+ ],
+ "Ab wheel": [
+  {
+   "n": "Kneeling cable crunch",
+   "sets": "3",
+   "reps": "12",
+   "why": "Rope behind the head, crunch down. Easy to add weight."
+  },
+  {
+   "n": "Body saw",
+   "sets": "3",
+   "reps": "10",
+   "why": "Same anti-arch work as the wheel, easier to control."
+  },
+  {
+   "n": "Hanging knee raise",
+   "sets": "3",
+   "reps": "10",
+   "why": "Core plus grip. Skip on days your fingers are sore."
+  }
+ ],
+ "Lying knee raises": [
+  {
+   "n": "Captain's chair knee raise",
+   "sets": "3",
+   "reps": "12",
+   "why": "Supported on the forearms, no finger load. You did these in September."
+  },
+  {
+   "n": "Hanging knee raise",
+   "sets": "3",
+   "reps": "10",
+   "why": "Same move from a bar. Grip plus core, very climbing-specific."
+  },
+  {
+   "n": "Reverse crunch",
+   "sets": "3",
+   "reps": "15",
+   "why": "Curl the hips up off the floor, not just the legs."
+  }
+ ],
+ "Hollow body hold": [
+  {
+   "n": "Hollow rocks",
+   "sets": "3",
+   "reps": "15",
+   "why": "Rock in the hollow shape. Harder than the hold."
+  },
+  {
+   "n": "Dead bug",
+   "sets": "3",
+   "reps": "12/side",
+   "why": "Easier version. Good if your lower back lifts in the hold."
+  },
+  {
+   "n": "L-sit tuck (on parallettes)",
+   "sets": "3",
+   "reps": "10s",
+   "why": "Hands on bars, knees up. Core and shoulders."
+  }
+ ]
+}

@@ -1,0 +1,1985 @@
+[
+ {
+  "id": "log-2026-08-10",
+  "date": "2026-08-10",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-11",
+  "date": "2026-08-11",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-12",
+  "date": "2026-08-12",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-17",
+  "date": "2026-08-17",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-18",
+  "date": "2026-08-18",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-19",
+  "date": "2026-08-19",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-25",
+  "date": "2026-08-25",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-26",
+  "date": "2026-08-26",
+  "name": "Gym",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-08-31",
+  "date": "2026-08-31",
+  "name": "Upper body + core",
+  "notes": "Plank best so far: 50 sec and 1 min",
+  "exercises": [
+   {
+    "name": "Dumbbell shoulder press",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "Lateral raises",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "Rear-delt fly",
+    "sets": "3",
+    "reps": "7"
+   },
+   {
+    "name": "Dumbbell chest press",
+    "sets": "",
+    "reps": ""
+   },
+   {
+    "name": "Incline dumbbell chest press",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "One-arm dumbbell row",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "Shoulder/lat pull",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "Chest pull",
+    "sets": "2",
+    "reps": ""
+   },
+   {
+    "name": "Hammer curls",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "Biceps curls (EZ/zigzag-bar)",
+    "sets": "",
+    "reps": ""
+   },
+   {
+    "name": "Reverse-hand triceps dips",
+    "sets": "2-3",
+    "reps": ""
+   },
+   {
+    "name": "Dumbbell triceps extensions",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "Captain's chair",
+    "sets": "3",
+    "reps": ""
+   },
+   {
+    "name": "Suitcases",
+    "sets": "",
+    "reps": ""
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "",
+    "reps": ""
+   },
+   {
+    "name": "Weighted sit-ups",
+    "sets": "",
+    "reps": ""
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": ""
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-03",
+  "date": "2026-09-03",
+  "name": "Legs — quads, hamstrings, glutes, calves",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Leg Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Goblet Squat / Incline Weighted Squat",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Romanian Deadlift",
+    "sets": "3",
+    "reps": "8-10"
+   },
+   {
+    "name": "Leg Curl",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Leg Extension",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Adductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Abductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Calf Raises",
+    "sets": "3",
+    "reps": "12-20"
+   },
+   {
+    "name": "Walking lunges (optional)",
+    "sets": "2",
+    "reps": "10/leg"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-08",
+  "date": "2026-09-08",
+  "name": "Core",
+  "notes": "Plank benchmark: 1 min",
+  "exercises": [
+   {
+    "name": "Captain's Chair",
+    "sets": "3",
+    "reps": "10-15"
+   },
+   {
+    "name": "Ab/low-back machine",
+    "sets": "3",
+    "reps": "10-15"
+   },
+   {
+    "name": "Dead Bugs",
+    "sets": "3",
+    "reps": "8-12/side"
+   },
+   {
+    "name": "Suitcase exercise",
+    "sets": "3",
+    "reps": "10-12/side"
+   },
+   {
+    "name": "Weighted Sit-ups",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Plank",
+    "sets": "3",
+    "reps": "30-60s"
+   },
+   {
+    "name": "45° Back Extension (optional)",
+    "sets": "2-3",
+    "reps": "10-15"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-09",
+  "date": "2026-09-09",
+  "name": "Arms & shoulders",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Dumbbell Shoulder Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell Lateral Raises",
+    "sets": "3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Rear-Delt Fly",
+    "sets": "3",
+    "reps": "10-15"
+   },
+   {
+    "name": "Bicep Curls (DB/EZ-bar)",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Hammer Curls",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Overhead Triceps Extension",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Triceps Machine / Reverse-Hand Dips",
+    "sets": "2-3",
+    "reps": "10-12"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-15",
+  "date": "2026-09-15",
+  "name": "Chest + Back + Shoulders + Arms",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Incline Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Lat Pulldown",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Seated Cable Row",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "One-arm Dumbbell Row",
+    "sets": "2",
+    "reps": "8-12/side"
+   },
+   {
+    "name": "Dumbbell Shoulder Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell Lateral Raises",
+    "sets": "3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Rear-Delt Fly",
+    "sets": "3",
+    "reps": "10-15"
+   },
+   {
+    "name": "Dumbbell Biceps Curl",
+    "sets": "2",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell/rope triceps extension",
+    "sets": "2-3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Suitcase (7.5kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Deadbugs",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Situps",
+    "sets": "1",
+    "reps": "12"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:20"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-17",
+  "date": "2026-09-17",
+  "name": "Legs — quads, hamstrings, glutes, calves + core",
+  "notes": "Plank PB: 1:02",
+  "exercises": [
+   {
+    "name": "Leg Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Goblet Squat / Incline Weighted Squat",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Romanian Deadlift",
+    "sets": "3",
+    "reps": "8-10"
+   },
+   {
+    "name": "Leg Curl",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Leg Extension",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Adductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Abductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Calf Raises",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Deadbugs",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Suitcase (7.5kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:02"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-21",
+  "date": "2026-09-21",
+  "name": "Chest + Back + Shoulders + Arms",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Incline Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Lat Pulldown",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Seated Cable Row",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "One-arm Dumbbell Row",
+    "sets": "2",
+    "reps": "8-12/side"
+   },
+   {
+    "name": "Dumbbell Shoulder Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell Lateral Raises",
+    "sets": "3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Rear-Delt Fly",
+    "sets": "3",
+    "reps": "10-15"
+   },
+   {
+    "name": "Dumbbell Biceps Curl",
+    "sets": "2",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell/rope triceps extension",
+    "sets": "2-3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Suitcase (7.5kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Deadbugs",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Situps",
+    "sets": "1",
+    "reps": "12"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:21"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-23",
+  "date": "2026-09-23",
+  "name": "Legs — quads, hamstrings, glutes, calves",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Leg Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Goblet Squat / Incline Weighted Squat",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Romanian Deadlift",
+    "sets": "3",
+    "reps": "8-10"
+   },
+   {
+    "name": "Leg Curl",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Leg Extension",
+    "sets": "2",
+    "reps": "10-12"
+   },
+   {
+    "name": "Adductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Abductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-29",
+  "date": "2026-09-29",
+  "name": "Chest + Back + Shoulders + Arms",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Incline Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Lat Pulldown (or one-arm row if machine broken)",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Seated Cable Row",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "One-arm Dumbbell Row",
+    "sets": "2",
+    "reps": "8-12/side"
+   },
+   {
+    "name": "Dumbbell Shoulder Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell Lateral Raises",
+    "sets": "3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Rear-Delt Fly",
+    "sets": "3",
+    "reps": "10-15"
+   },
+   {
+    "name": "Biceps Curl machine",
+    "sets": "2",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell/rope triceps extension",
+    "sets": "2-3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Suitcase",
+    "sets": "2",
+    "reps": "10"
+   },
+   {
+    "name": "Deadbugs",
+    "sets": "2",
+    "reps": "10"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:30:35"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-09-30",
+  "date": "2026-09-30",
+  "name": "Legs — quads, hamstrings, glutes, calves",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Leg Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Romanian Deadlift",
+    "sets": "3",
+    "reps": "8-10"
+   },
+   {
+    "name": "Leg Curl",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Leg Extension",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Sumo squat",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Side lying leg raise",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Calf Raises",
+    "sets": "3",
+    "reps": "12-20"
+   },
+   {
+    "name": "Deadbugs",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Suitcase",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:30:78"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-06",
+  "date": "2026-10-06",
+  "name": "Chest + Back + Shoulders + Arms",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Incline Dumbbell Chest Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Lat Pulldown (or one-arm row if machine broken)",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Seated Cable Row",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "One-arm Dumbbell Row",
+    "sets": "2",
+    "reps": "8-12/side"
+   },
+   {
+    "name": "Dumbbell Shoulder Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell Lateral Raises",
+    "sets": "3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Rear-Delt Fly",
+    "sets": "3",
+    "reps": "10-15"
+   },
+   {
+    "name": "Biceps Curl",
+    "sets": "2",
+    "reps": "8-12"
+   },
+   {
+    "name": "Dumbbell/rope triceps extension",
+    "sets": "2-3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Suitcase (10kg)",
+    "sets": "2",
+    "reps": "10"
+   },
+   {
+    "name": "Deadbugs",
+    "sets": "2",
+    "reps": "10"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:24:38"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-08",
+  "date": "2026-10-08",
+  "name": "Legs — quads, hamstrings, glutes, calves",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Leg Press",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Goblet Squat / Incline Weighted Squat",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Romanian Deadlift",
+    "sets": "3",
+    "reps": "8-10"
+   },
+   {
+    "name": "Leg Curl",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Leg Extension",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Adductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Abductor",
+    "sets": "2-3",
+    "reps": "12-15"
+   },
+   {
+    "name": "Suitcase (10kg)",
+    "sets": "2",
+    "reps": "10"
+   },
+   {
+    "name": "Deadbugs",
+    "sets": "2",
+    "reps": "10"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:40:25"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-13",
+  "date": "2026-10-13",
+  "name": "Arms + Shoulders + Back",
+  "notes": "No cardio warm-up (arm circles + shoulder rotations only)",
+  "exercises": [
+   {
+    "name": "Biceps curl (18kg)",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Hammer curl (10kg each)",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Overhead dumbbell triceps extension (10kg)",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Rope pushdown / reverse-hand dips",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Lateral raises (10kg each arm)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Rear-delt fly (30kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lat pulldown (46kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Seated cable row (45kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Suitcase crunches (10kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Pallof press",
+    "sets": "2",
+    "reps": "10/side"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-14",
+  "date": "2026-10-14",
+  "name": "Legs + Glutes + Chest",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Leg press (46kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Bulgarian split squat (7.5kg)",
+    "sets": "3",
+    "reps": "10/leg"
+   },
+   {
+    "name": "Romanian deadlift (5kg)",
+    "sets": "3",
+    "reps": "8-10"
+   },
+   {
+    "name": "Glute bridge (10kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Leg curl (40kg)",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Calf raises",
+    "sets": "3",
+    "reps": "20"
+   },
+   {
+    "name": "Dumbbell chest press (10kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Incline dumbbell press (10kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Ab wheel",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Sit-ups",
+    "sets": "2",
+    "reps": "10"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-20",
+  "date": "2026-10-20",
+  "name": "Arms + Shoulders + Back",
+  "notes": "No cardio warm-up",
+  "exercises": [
+   {
+    "name": "Biceps curl (18kg)",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Hammer curl (10kg each)",
+    "sets": "3",
+    "reps": "8-12"
+   },
+   {
+    "name": "Overhead dumbbell triceps extension (10kg)",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Rope pushdown / reverse-hand dips",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Lateral raises (10kg each)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Rear-delt fly (35kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lat pulldown (52.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Seated cable row (52kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Suitcase crunches (10kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Suitcase carry (12kg)",
+    "sets": "3",
+    "reps": "10/side"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Pallof press",
+    "sets": "2",
+    "reps": "10/side"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-21",
+  "date": "2026-10-21",
+  "name": "Legs + Glutes + Chest",
+  "notes": "",
+  "exercises": [
+   {
+    "name": "Leg curl (40kg)",
+    "sets": "3",
+    "reps": "13"
+   },
+   {
+    "name": "Leg press (55kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Bulgarian split squat (10kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Romanian deadlift (10kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Dumbbell chest press (10kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Incline dumbbell chest press (10kg)",
+    "sets": "4",
+    "reps": "10"
+   },
+   {
+    "name": "Glute drive (15kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Ab wheel",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Sit-ups",
+    "sets": "2",
+    "reps": "12"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-24",
+  "date": "2026-10-24",
+  "name": "Full body + core",
+  "notes": "Bonus third day; no dead hangs or farmer's carry (bouldering next day)",
+  "exercises": [
+   {
+    "name": "Dumbbell shoulder press (10kg)",
+    "sets": "1",
+    "reps": "15"
+   },
+   {
+    "name": "Dumbbell shoulder press (14kg)",
+    "sets": "2",
+    "reps": "10"
+   },
+   {
+    "name": "One-arm dumbbell row (14kg)",
+    "sets": "3",
+    "reps": "10/side"
+   },
+   {
+    "name": "Goblet squat (12.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Romanian deadlift (10kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Glute drive (17.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lying knee raises",
+    "sets": "3",
+    "reps": "10-12"
+   },
+   {
+    "name": "Hollow body hold",
+    "sets": "3",
+    "reps": "15-20s"
+   },
+   {
+    "name": "Plank",
+    "sets": "",
+    "reps": "1:06"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-10-25",
+  "date": "2026-10-25",
+  "name": "Bouldering",
+  "notes": "",
+  "exercises": []
+ },
+ {
+  "id": "log-2026-10-27",
+  "date": "2026-10-27",
+  "name": "Arms + Shoulders + Back",
+  "notes": "No hanging work (sore hands). Rear delt: 1 clean set of 15, 2 sets as 5+5+5 with rests.",
+  "exercises": [
+   {
+    "name": "Biceps curl (23kg)",
+    "sets": "3",
+    "reps": "13"
+   },
+   {
+    "name": "Rear delt (35kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lat pulldown (55kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Vertical row (52kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Hammer curl (10kg each)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Lateral raises (10kg each)",
+    "sets": "4",
+    "reps": "10"
+   },
+   {
+    "name": "Suitcase crunches (10kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Plank",
+    "sets": "2",
+    "reps": "1:30 total"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-03",
+  "date": "2026-11-03",
+  "name": "Legs + Glutes + Chest",
+  "notes": "First session back after being sick. No plank.",
+  "exercises": [
+   {
+    "name": "Leg press (55kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Bulgarian split squat (10kg)",
+    "sets": "3",
+    "reps": "8/leg"
+   },
+   {
+    "name": "Romanian deadlift (10kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Leg curl (40kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Glute drive (20kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Dumbbell chest press (10kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Incline dumbbell press (10kg)",
+    "sets": "2",
+    "reps": "12"
+   },
+   {
+    "name": "Calf raises",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Ab wheel",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Lying knee raises",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Hollow body hold",
+    "sets": "3",
+    "reps": "20s"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-04",
+  "date": "2026-11-04",
+  "name": "Arms + Shoulders + Back",
+  "notes": "Same weights, sets and reps as Oct 27. Added face pulls and scapular pull-ups (first time). Skipped plank.",
+  "exercises": [
+   {
+    "name": "Biceps curl (23kg)",
+    "sets": "3",
+    "reps": "13"
+   },
+   {
+    "name": "Hammer curl (10kg each)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Lateral raises (10kg each)",
+    "sets": "4",
+    "reps": "10"
+   },
+   {
+    "name": "Rear delt (35kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lat pulldown (55kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Vertical row (52kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Suitcase crunches (10kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Face pull (light)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Scapular pull-ups",
+    "sets": "2",
+    "reps": "8"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "12"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-10",
+  "date": "2026-11-10",
+  "name": "Arms + Shoulders + Back",
+  "notes": "Logged from the checklist. First negative pull-ups. Plank back in: 1:40 single hold.",
+  "exercises": [
+   {
+    "name": "Biceps curl (23kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Hammer curl (12.5kg each)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Overhead dumbbell triceps extension (12.5kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Reverse-hand triceps dips",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Lateral raises (12.5kg each)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Rear delt (35kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Face pull (12.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lat pulldown (57.3kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Vertical row (59kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Scapular pull-ups",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Negative pull-ups",
+    "sets": "2",
+    "reps": "3"
+   },
+   {
+    "name": "Suitcase crunches (12.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Plank",
+    "sets": "1",
+    "reps": "1:40"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-11",
+  "date": "2026-11-11",
+  "name": "Legs + Glutes + Chest",
+  "notes": "Logged from the checklist. Leg extension back in, first weighted calf raises.",
+  "exercises": [
+   {
+    "name": "Leg press (64kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Bulgarian split squat (10kg)",
+    "sets": "3",
+    "reps": "10/leg"
+   },
+   {
+    "name": "Romanian deadlift (12.5kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Leg curl (45kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Glute drive (22.5kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Leg extension (41kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Calf raises (5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Dumbbell chest press (12kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Incline dumbbell press (12kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Ab wheel",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Lying knee raises",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Hollow body hold",
+    "sets": "3",
+    "reps": "20s"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-17",
+  "date": "2026-11-17",
+  "name": "Arms + Shoulders + Back",
+  "notes": "Logged from the checklist. Plank 1:50 single hold, new best.",
+  "exercises": [
+   {
+    "name": "Biceps curl (23kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Hammer curl (12.5kg each)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Overhead dumbbell triceps extension (12.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Reverse-hand triceps dips",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lateral raises (12.5kg each)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Rear delt (35kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Face pull (15kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Lat pulldown (57.3kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Vertical row (59kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Scapular pull-ups",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Negative pull-ups",
+    "sets": "3",
+    "reps": "3"
+   },
+   {
+    "name": "Suitcase crunches (15kg)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Plank",
+    "sets": "1",
+    "reps": "1:50"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-18",
+  "date": "2026-11-18",
+  "name": "Legs + Glutes + Chest",
+  "notes": "Logged from the checklist.",
+  "exercises": [
+   {
+    "name": "Leg press (68.5kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Bulgarian split squat (12.5kg)",
+    "sets": "3",
+    "reps": "8/leg"
+   },
+   {
+    "name": "Romanian deadlift (15kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Leg curl (45kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Glute drive (25kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Leg extension (46kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Calf raises (5kg)",
+    "sets": "3",
+    "reps": "20"
+   },
+   {
+    "name": "Dumbbell chest press (14kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Incline dumbbell press (12kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Ab wheel",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Lying knee raises",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Hollow body hold",
+    "sets": "3",
+    "reps": "23s"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-25",
+  "date": "2026-11-25",
+  "name": "Arms + Shoulders + Back",
+  "notes": "Logged from the checklist. Body saw instead of plank.",
+  "exercises": [
+   {
+    "name": "Biceps curl (25.3kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Hammer curl (15kg each)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Overhead dumbbell triceps extension (15kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Reverse-hand triceps dips",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Lateral raises (12.5kg each)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Rear delt (35kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Face pull (15kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lat pulldown (61.3kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Vertical row (66kg)",
+    "sets": "6",
+    "reps": "3"
+   },
+   {
+    "name": "Scapular pull-ups",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Negative pull-ups",
+    "sets": "3",
+    "reps": "4"
+   },
+   {
+    "name": "Suitcase crunches (15kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Body saw",
+    "sets": "3",
+    "reps": "10"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-11-26",
+  "date": "2026-11-26",
+  "name": "Legs + Glutes + Chest",
+  "notes": "Logged from the checklist.",
+  "exercises": [
+   {
+    "name": "Leg press (73kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Bulgarian split squat (12.5kg)",
+    "sets": "3",
+    "reps": "10/leg"
+   },
+   {
+    "name": "Romanian deadlift (17.5kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Leg curl (45kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Glute drive (27.5kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Leg extension (50kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Calf raises (7.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Dumbbell chest press (14kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Incline dumbbell press (12kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Ab wheel",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Lying knee raises",
+    "sets": "3",
+    "reps": "20"
+   },
+   {
+    "name": "Hollow body hold",
+    "sets": "3",
+    "reps": "25s"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-12-01",
+  "date": "2026-12-01",
+  "name": "Arms + Shoulders + Back",
+  "notes": "Logged from the checklist.",
+  "exercises": [
+   {
+    "name": "Biceps curl (25.3kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Hammer curl (15kg each)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Overhead dumbbell triceps extension (15kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Reverse-hand triceps dips",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lateral raises (15kg each)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Rear delt (35kg)",
+    "sets": "3",
+    "reps": "13"
+   },
+   {
+    "name": "Face pull (17.5kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Lat pulldown (61.3kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Vertical row (66kg)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Scapular pull-ups",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Negative pull-ups",
+    "sets": "3",
+    "reps": "5"
+   },
+   {
+    "name": "Suitcase crunches (15kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Plank",
+    "sets": "2",
+    "reps": "1:30"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-12-02",
+  "date": "2026-12-02",
+  "name": "Legs + Glutes + Chest",
+  "notes": "Logged from the checklist.",
+  "exercises": [
+   {
+    "name": "Leg press (73kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Bulgarian split squat (15kg)",
+    "sets": "3",
+    "reps": "8/leg"
+   },
+   {
+    "name": "Romanian deadlift (20kg)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Leg curl (50kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Glute drive (27.5kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Leg extension (50kg)",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Calf raises (7.5kg)",
+    "sets": "3",
+    "reps": "20"
+   },
+   {
+    "name": "Dumbbell chest press (16kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Incline dumbbell press (14kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Ab wheel",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lying knee raises",
+    "sets": "3",
+    "reps": "12"
+   },
+   {
+    "name": "Hollow body hold",
+    "sets": "3",
+    "reps": "22s"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-12-08",
+  "date": "2026-12-08",
+  "name": "Arms + Shoulders + Back",
+  "notes": "Logged from the checklist.",
+  "exercises": [
+   {
+    "name": "Biceps curl (27kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Hammer curl (17.5kg each)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Overhead dumbbell triceps extension (17.5kg)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Reverse-hand triceps dips",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lateral raises (15kg each)",
+    "sets": "3",
+    "reps": "10"
+   },
+   {
+    "name": "Rear delt (35kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Face pull (17.5kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Lat pulldown (64kg)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Vertical row (66kg)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Scapular pull-ups",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Negative pull-ups",
+    "sets": "3",
+    "reps": "4"
+   },
+   {
+    "name": "Suitcase crunches (15kg)",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Dead bugs",
+    "sets": "3",
+    "reps": "15"
+   },
+   {
+    "name": "Plank",
+    "sets": "1",
+    "reps": "1:01"
+   }
+  ]
+ },
+ {
+  "id": "log-2026-12-09",
+  "date": "2026-12-09",
+  "name": "Legs + Glutes + Chest",
+  "notes": "Stopped early: felt worn out after a few exercises. Day after a Day 1 session.",
+  "exercises": [
+   {
+    "name": "Light finger hangs",
+    "sets": "1",
+    "reps": "10 min"
+   },
+   {
+    "name": "Leg press (77.5kg)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Bulgarian split squat (15kg)",
+    "sets": "3",
+    "reps": "10/leg"
+   },
+   {
+    "name": "Romanian deadlift (20kg)",
+    "sets": "3",
+    "reps": "8"
+   },
+   {
+    "name": "Leg curl (50kg)",
+    "sets": "1",
+    "reps": "10"
+   }
+  ]
+ }
+]

@@ -1,0 +1,329 @@
+[
+ {
+  "title": "Day 1 — Arms + Shoulders + Back",
+  "sub": "Done Oct 13 to Dec 8 · 9 sessions · back work now comes first",
+  "groups": [
+   {
+    "label": "Back (do these first)",
+    "items": [
+     {
+      "n": "Lat pulldown",
+      "key": "^lat pulldown",
+      "log": "Lat pulldown (64kg)",
+      "t": "64 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "3×8 at 64 kg on Dec 8, done after arms. Fresh at the start, aim for 3×10."
+     },
+     {
+      "n": "Row (seated cable / vertical)",
+      "key": "(seated cable row|vertical row)",
+      "log": "Vertical row (66kg)",
+      "t": "66 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "3×8 at 66 kg twice. Done early in the session, push for 3×10."
+     },
+     {
+      "n": "Scapular pull-ups",
+      "key": "scapular",
+      "log": "Scapular pull-ups",
+      "t": "3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "Dropped from 3×12 to 3×8 on Dec 8 with tired grip. Back to 3×12 while fresh."
+     },
+     {
+      "n": "Negative pull-ups",
+      "key": "negative",
+      "log": "Negative pull-ups",
+      "t": "3×5",
+      "sets": "3",
+      "reps": "5",
+      "why": "Dropped from 3×5 to 3×4 on Dec 8. Get 3×5 back, 5 sec down. Stop if fingertips feel hot."
+     }
+    ]
+   },
+   {
+    "label": "Shoulders",
+    "items": [
+     {
+      "n": "Dumbbell shoulder press",
+      "key": "^dumbbell shoulder press",
+      "log": "Dumbbell shoulder press (14kg)",
+      "t": "14 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "New in place of hammer curl: your only overhead push. Last done Oct 24 (14 kg 2×10). Balances all the pulling from climbing."
+     },
+     {
+      "n": "Lateral raises",
+      "key": "^lateral raises",
+      "log": "Lateral raises (15kg each)",
+      "t": "15 kg each · 3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "3×10 at 15 kg done. Same weight, 3×12."
+     },
+     {
+      "n": "Rear delt",
+      "key": "^rear.?delt",
+      "log": "Rear delt (40kg)",
+      "t": "40 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "Finally 3×15 at 35 kg after four sessions. Up to 40 kg."
+     },
+     {
+      "n": "Face pull",
+      "key": "face pull",
+      "log": "Face pull (20kg)",
+      "t": "20 kg · 3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "3×15 at 17.5 kg done. Up to 20 kg."
+     }
+    ]
+   },
+   {
+    "label": "Arms",
+    "items": [
+     {
+      "n": "Biceps curl",
+      "key": "^biceps curl",
+      "log": "Biceps curl (27kg)",
+      "t": "27 kg · 3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "First time at 27 kg (3×10). Same weight, 3×12."
+     },
+     {
+      "n": "Overhead triceps extension",
+      "key": "overhead dumbbell triceps",
+      "log": "Overhead dumbbell triceps extension (17.5kg)",
+      "t": "17.5 kg · 3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "3×10 at 17.5 kg done. Same weight, 3×12."
+     },
+     {
+      "n": "Reverse-hand dips",
+      "key": "(reverse-hand|rope pushdown)",
+      "log": "Reverse-hand triceps dips",
+      "t": "3×20",
+      "sets": "3",
+      "reps": "20",
+      "why": "3×15 with the pause done twice. 3×20, or Swap to rope pushdown so you can add weight."
+     }
+    ]
+   },
+   {
+    "label": "Core",
+    "items": [
+     {
+      "n": "Suitcase crunches",
+      "key": "^suitcase crunch",
+      "log": "Suitcase crunches (17.5kg)",
+      "t": "17.5 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "3×15 at 15 kg done. Up to 17.5 kg."
+     },
+     {
+      "n": "Side plank",
+      "key": "^side plank",
+      "log": "Side plank",
+      "t": "3×30s/side",
+      "sets": "3",
+      "reps": "30s/side",
+      "why": "New in place of dead bugs (stuck at 3×15 for five sessions). Works the obliques nothing else covers; helps keep hips close to the wall."
+     },
+     {
+      "n": "Plank",
+      "key": "^plank",
+      "log": "Plank",
+      "t": "1 set · 1:30",
+      "sets": "1",
+      "reps": "1:30",
+      "why": "1:01 on Dec 8, last at the end of a long session. Aim for 1:30; best is 1:50."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Day 2 — Legs + Glutes + Chest",
+  "sub": "Done Oct 14 to Dec 9 · 9 sessions (Dec 9 cut short)",
+  "groups": [
+   {
+    "label": "Fingers (do first, fresh hands)",
+    "items": [
+     {
+      "n": "Light finger hangs",
+      "key": "^light finger hang",
+      "log": "Light finger hangs",
+      "t": "10 min light",
+      "sets": "1",
+      "reps": "10 min",
+      "why": "Done once (Dec 9). Hang 10 s, rest 20 s, for 10 min. Big edge or bar, feet on the floor taking part of your weight. Should feel easy, never painful. Skip on sore-skin days."
+     }
+    ]
+   },
+   {
+    "label": "Legs + Glutes",
+    "items": [
+     {
+      "n": "Leg press",
+      "key": "^leg press",
+      "log": "Leg press (77.5kg)",
+      "t": "77.5 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "77.5 kg for 3×8 on a tired day (Dec 9). Same weight, aim for 3×10."
+     },
+     {
+      "n": "Bulgarian split squat",
+      "key": "^bulgarian",
+      "log": "Bulgarian split squat (15kg)",
+      "t": "15 kg · 3×10/leg",
+      "sets": "3",
+      "reps": "10/leg",
+      "why": "3×10/leg at 15 kg done, even on a tired day. Repeat once fresh, then 17.5 kg."
+     },
+     {
+      "n": "Romanian deadlift",
+      "key": "^romanian",
+      "log": "Romanian deadlift (20kg)",
+      "t": "20 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "First time at 20 kg (3×8). Same weight, 3×10."
+     },
+     {
+      "n": "Leg curl",
+      "key": "^leg curl",
+      "log": "Leg curl (50kg)",
+      "t": "50 kg · 3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "First time at 50 kg (3×10). Same weight, 3×12."
+     },
+     {
+      "n": "Glute drive",
+      "key": "^glute (drive|bridge)",
+      "log": "Glute drive (30kg)",
+      "t": "30 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "3×12 at 27.5 kg done. Up to 30 kg."
+     },
+     {
+      "n": "Leg extension",
+      "key": "^leg extension",
+      "log": "Leg extension (55kg)",
+      "t": "55 kg · 3×10",
+      "sets": "3",
+      "reps": "10",
+      "why": "3×12 at 50 kg done. Next plate, about 55 kg."
+     },
+     {
+      "n": "Calf raises",
+      "key": "^calf",
+      "log": "Calf raises (10kg)",
+      "t": "10 kg · 3×15",
+      "sets": "3",
+      "reps": "15",
+      "why": "3×20 at 7.5 kg done. Up to 10 kg."
+     }
+    ]
+   },
+   {
+    "label": "Chest",
+    "items": [
+     {
+      "n": "Dumbbell chest press",
+      "key": "^dumbbell chest press",
+      "log": "Dumbbell chest press (16kg)",
+      "t": "16 kg · 3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "First time at 16 kg (3×10). Same weight, 3×12."
+     },
+     {
+      "n": "Incline dumbbell press",
+      "key": "^incline",
+      "log": "Incline dumbbell press (14kg)",
+      "t": "14 kg · 3×12",
+      "sets": "3",
+      "reps": "12",
+      "why": "First time at 14 kg (3×10). Same weight, 3×12."
+     }
+    ]
+   },
+   {
+    "label": "Core",
+    "items": [
+     {
+      "n": "Ab wheel",
+      "key": "^ab wheel",
+      "log": "Ab wheel",
+      "t": "3×10 · longer roll",
+      "sets": "3",
+      "reps": "10",
+      "why": "3×15 done. Fewer reps, roll out further each time, or Swap to body saw."
+     },
+     {
+      "n": "Lying knee raises",
+      "key": "^lying knee",
+      "log": "Lying knee raises",
+      "t": "3×15 · 3 sec down",
+      "sets": "3",
+      "reps": "15",
+      "why": "3×12 with slow lowering done. Keep it slow, 3×15."
+     },
+     {
+      "n": "Hollow body hold",
+      "key": "^hollow",
+      "log": "Hollow body hold",
+      "t": "3×25s",
+      "sets": "3",
+      "reps": "25s",
+      "why": "22 s on Dec 2, below your 25 s. Aim to get 25 s back before trying 30 s."
+     }
+    ]
+   },
+   {
+    "label": "Mobility (after, about 10 min)",
+    "items": [
+     {
+      "n": "Deep squat hold",
+      "key": "^deep squat",
+      "log": "Deep squat hold",
+      "t": "2×60s",
+      "sets": "2",
+      "reps": "60s",
+      "why": "Heels down, chest up, push the knees out with the elbows. Helps high steps."
+     },
+     {
+      "n": "Pigeon stretch",
+      "key": "^pigeon",
+      "log": "Pigeon stretch",
+      "t": "60s/side",
+      "sets": "1",
+      "reps": "60s/side",
+      "why": "Opens the hips for turning in and flagging on the wall."
+     },
+     {
+      "n": "Frog stretch",
+      "key": "^frog",
+      "log": "Frog stretch",
+      "t": "2×45s",
+      "sets": "2",
+      "reps": "45s",
+      "why": "Knees wide on the floor, rock the hips back slowly. Helps keep hips close to the wall."
+     }
+    ]
+   }
+  ]
+ }
+]
