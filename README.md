@@ -5,6 +5,13 @@ It runs on its own with its own database. The original page and its data are not
 
 ## Run it
 
+
+
+
+
+
+
+
 Requirements: JDK 21 and Maven 3.9. Node is downloaded automatically by Vaadin on the first run.
 
 ```bash
